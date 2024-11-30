@@ -23,3 +23,10 @@ size
 `never`[]
 
 - xx
+
+## Example
+
+```js
+ console.log(chunk([1, 2, 3])) // [[1], [2], [3]]
+
+```
