@@ -1,0 +1,1 @@
+Docs made with  by [typedoc](https://typedoc.org/)、[typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) & [typedoc-github-wiki-theme](https://www.npmjs.com/package/typedoc-github-wiki-theme).
